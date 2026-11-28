@@ -167,7 +167,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;
@@ -180,5 +180,31 @@
   &::after {
     right: 0;
     border-right-color: var(--border);
+  }
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+article {
+  background-color: purple;
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 5px;
+  margin: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  article {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
   }
 }

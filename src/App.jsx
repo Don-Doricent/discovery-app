@@ -40,11 +40,13 @@ function App() {
 
   const movieCards = movies.map((movie) => {
     return (
-      <article key={movie.title}>
-        <h2>{movie.title}</h2>
-        <p>{movie.year}</p>
-        <p>{movie.genre}</p>
-        <p>{movie.description}</p>
+      <article>
+        <section key={movie.title}>
+          <h2>{movie.title}</h2>
+          <p>{movie.year}</p>
+          <p>{movie.genre}</p>
+          <p>{movie.description}</p>
+        </section>
       </article>
     );
   });
@@ -58,7 +60,7 @@ function App() {
         <p>A place to find out your next watch, based on how you're feeling.</p>
         <ul>{movieTitles}</ul>
         <ul>{dailyMood}</ul>
-        <section>{movieCards}</section>
+        <section className="card-container">{movieCards}</section>
       </main>
     </>
   );
